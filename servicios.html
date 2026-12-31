@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Servicios — You & Beauty · Madrid</title>
+<meta name="description" content="Servicios de You & Beauty en Madrid.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header id="header" class="scrolled">
+  <a href="index.html" class="logo" aria-label="You & Beauty, inicio"><span class="logo-mark">Y</span><span class="logo-text"><span class="script">You & Beauty</span><small>Centro de estética</small></span></a>
+  <nav id="nav" aria-label="Navegación principal"><ul><li><a href="index.html#inicio">Inicio</a></li><li><a href="servicios.html">Servicios</a></li><li><a href="index.html#galeria">Galería</a></li><li><a href="index.html#opiniones">Opiniones</a></li><li><a href="index.html#contacto">Contacto</a></li></ul></nav><button class="nav-toggle" id="navToggle" aria-label="Abrir menú">☰</button>
+</header>
+
+<div class="page-hero">
+  <span class="eyebrow">Nuestro catálogo</span>
+  <h1>Servicios</h1>
+  <p>Organizados por categoría. Toca una tarjeta para ver los servicios y pedir precio o cita.</p>
+</div>
+
+<div class="tabs">
+  <button class="tab-btn active" data-tab="facial">Facial</button>
+  <button class="tab-btn" data-tab="cuerpo">Cuerpo y más</button>
+  
+</div>
+
+<div class="tab-panel active" id="facial">
+  <div class="tab-intro"><span class="script">Rostro</span><h2>Tratamientos faciales</h2><p>Para una piel limpia y sin manchas.</p></div>
+  <div class="cat-grid">
+    <div class="cat-card" onclick="openModal('higiene')"><img src="stock_01.jpg" alt="Higiene facial" loading="lazy"><div class="cat-card-text"><h3>Higiene facial</h3><span>Ver servicios</span></div></div>
+    <div class="cat-card" onclick="openModal('mirada')"><img src="stock_04.jpg" alt="Pestañas" loading="lazy"><div class="cat-card-text"><h3>Pestañas</h3><span>Ver servicios</span></div></div>
+  </div>
+</div>
+
+<div class="tab-panel" id="cuerpo">
+  <div class="tab-intro"><span class="script">Cuerpo</span><h2>Cuerpo, uñas y pelo</h2><p>Todo en el mismo centro.</p></div>
+  <div class="cat-grid">
+    <div class="cat-card" onclick="openModal('laser')"><img src="stock_02.jpg" alt="Láser y presoterapia" loading="lazy"><div class="cat-card-text"><h3>Láser y presoterapia</h3><span>Ver servicios</span></div></div>
+    <div class="cat-card" onclick="openModal('unas')"><img src="stock_03.jpg" alt="Manicura y peluquería" loading="lazy"><div class="cat-card-text"><h3>Manicura y peluquería</h3><span>Ver servicios</span></div></div>
+  </div>
+</div>
+
+
+<p class="services-note">¿Quieres saber precios o tienes dudas? Escríbenos por WhatsApp al <a href="https://wa.me/34622028505" target="_blank" rel="noopener" style="color:var(--red)">622 02 85 05</a> y te asesoramos sin compromiso.</p>
+
+<div class="modal-overlay" id="modal-higiene"><div class="modal">
+  <button class="modal-close" onclick="closeModal('higiene')" aria-label="Cerrar">×</button>
+  <h3>Higiene facial</h3><p class="modal-sub">Con punta de diamante</p>
+  <div class="svc-row"><div><div class="svc-name">Higiene facial</div><span class="svc-desc"></span></div><div class="svc-price">Consultar</div></div>
+  <div class="svc-row"><div><div class="svc-name">Microdermoabrasión con punta de diamante</div><span class="svc-desc"></span></div><div class="svc-price">Consultar</div></div>
+  <div class="svc-row"><div><div class="svc-name">Radiofrecuencia</div><span class="svc-desc"></span></div><div class="svc-price">Consultar</div></div>
+  <a class="modal-cta alt" href="https://wa.me/34622028505?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20higiene%20facial" target="_blank" rel="noopener">Pedir cita por WhatsApp</a>
+</div></div>
+
+<div class="modal-overlay" id="modal-mirada"><div class="modal">
+  <button class="modal-close" onclick="closeModal('mirada')" aria-label="Cerrar">×</button>
+  <h3>Pestañas</h3><p class="modal-sub">Mirada natural</p>
+  <div class="svc-row"><div><div class="svc-name">Lifting de pestañas</div><span class="svc-desc"></span></div><div class="svc-price">Consultar</div></div>
+  <div class="svc-row"><div><div class="svc-name">Tinte de pestañas</div><span class="svc-desc"></span></div><div class="svc-price">Consultar</div></div>
+  <a class="modal-cta alt" href="https://wa.me/34622028505?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20pesta%C3%B1as" target="_blank" rel="noopener">Pedir cita por WhatsApp</a>
+</div></div>
+
+<div class="modal-overlay" id="modal-laser"><div class="modal">
+  <button class="modal-close" onclick="closeModal('laser')" aria-label="Cerrar">×</button>
+  <h3>Láser y presoterapia</h3><p class="modal-sub">Y solárium</p>
+  <div class="svc-row"><div><div class="svc-name">Depilación láser</div><span class="svc-desc"></span></div><div class="svc-price">Consultar</div></div>
+  <div class="svc-row"><div><div class="svc-name">Presoterapia</div><span class="svc-desc"></span></div><div class="svc-price">Consultar</div></div>
+  <div class="svc-row"><div><div class="svc-name">Solárium</div><span class="svc-desc"></span></div><div class="svc-price">Consultar</div></div>
+  <a class="modal-cta alt" href="https://wa.me/34622028505?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20l%C3%A1ser%20y%20presoterapia" target="_blank" rel="noopener">Pedir cita por WhatsApp</a>
+</div></div>
+
+<div class="modal-overlay" id="modal-unas"><div class="modal">
+  <button class="modal-close" onclick="closeModal('unas')" aria-label="Cerrar">×</button>
+  <h3>Manicura y peluquería</h3><p class="modal-sub">Para estar perfecta</p>
+  <div class="svc-row"><div><div class="svc-name">Manicura semipermanente</div><span class="svc-desc"></span></div><div class="svc-price">Consultar</div></div>
+  <div class="svc-row"><div><div class="svc-name">Corte y peinado</div><span class="svc-desc"></span></div><div class="svc-price">Consultar</div></div>
+  <div class="svc-row"><div><div class="svc-name">Nanoplastia</div><span class="svc-desc"></span></div><div class="svc-price">Consultar</div></div>
+  <a class="modal-cta alt" href="https://wa.me/34622028505?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20manicura%20y%20peluquer%C3%ADa" target="_blank" rel="noopener">Pedir cita por WhatsApp</a>
+</div></div>
+
+
+<footer>
+  <div class="footer-bottom" style="margin-top:0">
+    <span>Propuesta de diseño para You & Beauty - demo, no es el sitio web oficial del negocio.</span>
+    <span><a href="aviso-legal.html">Aviso Legal</a> &middot; <a href="politica-privacidad.html">Privacidad</a> &middot; <a href="politica-cookies.html">Cookies</a></span>
+  </div>
+</footer>
+
+<div id="cookie-banner" class="cookie-banner"><p>Esta web utiliza cookies de terceros (Google Maps) para ofrecerte la mejor experiencia. Puedes aceptar su uso o rechazarlas. <a href="politica-cookies.html">Más información</a></p><div class="cookie-actions"><button onclick="setCookieChoice('rejected')" class="ck-reject">Rechazar</button><button onclick="setCookieChoice('accepted')" class="ck-accept">Aceptar</button></div></div>
+<div class="social-fabs"><a class="wa-fab" href="https://wa.me/34622028505?text=Hola%2C%20he%20visto%20vuestra%20web%20y%20me%20gustar%C3%ADa%20pedir%20cita%20en%20You%20%26%20Beauty" target="_blank" rel="noopener" aria-label="Escribir por WhatsApp"><svg width="28" height="28" viewBox="0 0 24 24" fill="white"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1s-.5-.1-.7.1-.8 1-.9 1.2-.3.2-.6.1a8.2 8.2 0 0 1-2.4-1.5 9 9 0 0 1-1.7-2.1c-.2-.3 0-.5.1-.6l.4-.5.3-.5v-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6a1.1 1.1 0 0 0-.8.4 3.4 3.4 0 0 0-1 2.5 5.9 5.9 0 0 0 1.2 3.1 13.5 13.5 0 0 0 5.2 4.6c2.6 1 2.6.7 3.1.6a2.6 2.6 0 0 0 1.7-1.2 2.1 2.1 0 0 0 .2-1.2c-.1-.1-.3-.2-.6-.3ZM12 21.8a9.8 9.8 0 0 1-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4A9.8 9.8 0 1 1 12 21.8Zm8.4-18.3A11.8 11.8 0 0 0 1.8 17.7L.2 23.8l6.3-1.6a11.8 11.8 0 0 0 5.6 1.4A11.8 11.8 0 0 0 20.4 3.5Z"/></svg></a></div>
+<script src="main.js"></script>
+</body>
+</html>
